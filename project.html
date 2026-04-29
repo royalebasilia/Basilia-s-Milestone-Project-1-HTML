@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MY HTML MILESTONE PROJECT</title>
+    </head>
+    <body>
+        <header class="header">
+            <h1>Welcome To Bechdemy</h1>
+            <nav>
+                <a href="#contact">Contact Us</a>
+            </nav>
+        </header>
+        <hr>
+        <main class="main">
+        <section class="video-section">
+            <h2>Who We Are</h2>
+            <p>Bechdemy is a modern tech learning platform where innovation meetss practical skill development</p>
+            <video width="400" autoplay muted loop>
+              <source src="softwarehtml/video.mp4"a type="video/mp4">  
+                Your browser does not support video. 
+            </video>
+        </section>
+        <hr>
+        <h2>What we do</h2>
+        <p>At Bechdemy, we learn, build, and explore technology together</p>
+        <img src="softwarehtml/bechimage.jpeg" alt="image1">
+        <hr>
+        
+        <section class="table-section">
+            <h2>Weekly Study Plan</h2>
+            <table border="1">
+                <caption>Study Schedule</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">Activity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                     <th scope="row">Monday</th>
+                     <td>HTML Practice</td>   
+                    </tr>
+                    <tr>
+                     <th scope="row">Tuesday</th>
+                     <td>CSS Basics</td>   
+                    </tr>
+                    <tr>
+                     <th scope="row">Wednesday</th>
+                     <td>Assignments</td>   
+                    </tr>
+                    <tr>
+                     <th scope="row">Thursday</th>
+                     <td>Novara Community Engagement</td>   
+                    </tr>
+                    <tr>
+                     <th scope="row">Friday</th>
+                     <td>Projects</td>   
+                    </tr>
+                </tbody>
+            </table>
+                </section>
+                </main>
+                <hr>
+                <section id="contact" class="form-section">
+                    <h2>Find A Tutor</h2>
+                    <p>Fill the form below to get assigned to a tutor for your academic journey.</p>
+                    <form>
+                        <label for="name">Full Name</label> <br>
+                        <input type="text" placeholder="fullname"  id="name" name="name" minlength="20" required><br> <br>
+
+                        <label for="email">Email</label> <br>
+                        <input type="text" placeholder="example@example.com" id="email" name="email" required> <br> <br>
+
+                        <label for="phone">Phone Number</label> <br>
+                        <input type="tel" placeholder="Please enter a valid phone number" id="phone" name="phone" maxlength="11" required> <br> <br>
+
+                        <label for="city">City</label> <br>
+                        <select id="city" name="city" required>
+                        <option value="">Select City</option>
+                        <option>Awka</option>
+                        <option>Awada</option>
+                        <option>Obosi</option>
+                        <option>Ogidi</option>
+                        <option>Nkpor</option>
+                        <option>Onitsha</option>
+                        <option>Nnewi</option>
+                        <option>Trans-Nkisi</option>
+                        <option>Nkwelle</option>
+                        <option>Nsugbe</option>
+                        </select> <br><br>
+
+                        <label for="message">Message:</label><br>
+                        <textarea id="message" name="message" maxlength="100" required></textarea><br><br>
+
+                        <p><b> How should we contact you?</b></p>
+                        
+                        <ul style="list-style-type: none;"></ul> 
+                            <li><input type="radio" name="choice"> Phone</li>
+                             <li><input type="radio" name="choice">Email</li>
+                              <li><input type="radio" name="choice">Both</li>
+                        </ul><br>
+
+                        <p><b> Where did you hear about us?</b></p>
+                        
+                        <ul style="list-style-type: none;"></ul> 
+                            <li><input type="checkbox" id="html"> Friend</li>
+                             <li><input type="checkbox" id="html">TS Academy</li>
+                              <li><input type="checkbox" id="html">Others</li>
+                        </ul><br><br>
+                        <button type="submit">Submit</button>
+                    </form>
+                </section>
+                <hr>
+
+                <footer class="footer">
+                    <p>Quick Links</p>
+                    <ul>
+                        <li><a href="#">How it works</a></li>
+                        <li><a href="#">Featured</a></li>
+                        <li><a href="#">Partnership</a></li>
+                        <li><a href="#">Business Relation</a></li>
+                    </ul> 
+                    <hr>
+                            <p>&copy; 2026 Bechdemy. All Rights Reserved</p>
+
+                </footer>
+
+    </body>
+</html>
